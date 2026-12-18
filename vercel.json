@@ -1,0 +1,44 @@
+{
+  "version": 2,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Permissions-Policy",
+          "value": "microphone=*"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    { "source": "/pt-br", "destination": "/index.html" },
+    { "source": "/pt-br/", "destination": "/index.html" },
+    { "source": "/pt-pt", "destination": "/index.html" },
+    { "source": "/pt-pt/", "destination": "/index.html" },
+    { "source": "/en", "destination": "/index.html" },
+    { "source": "/en/", "destination": "/index.html" },
+    { "source": "/es-es", "destination": "/index.html" },
+    { "source": "/es-es/", "destination": "/index.html" },
+    { "source": "/login", "destination": "/index.html" },
+    { "source": "/login/", "destination": "/index.html" },
+    { "source": "/customizations", "destination": "/index.html" },
+    { "source": "/customizations/", "destination": "/index.html" },
+    { "source": "/plans", "destination": "/index.html" },
+    { "source": "/plans/", "destination": "/index.html" },
+    { "source": "/planos", "destination": "/index.html" },
+    { "source": "/planos/", "destination": "/index.html" },
+    { "source": "/support", "destination": "/index.html" },
+    { "source": "/support/", "destination": "/index.html" },
+    { "source": "/clearmode", "destination": "/index.html" },
+    { "source": "/clearmode/", "destination": "/index.html" },
+    { "source": "/darkmode", "destination": "/index.html" },
+    { "source": "/darkmode/", "destination": "/index.html" },
+    { "source": "/((?!api/|assets/|koala-.*\\.png$).*)", "destination": "/index.html" }
+  ],
+  "functions": {
+    "api/chat.js": {
+      "maxDuration": 60
+    }
+  }
+}
